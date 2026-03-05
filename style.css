@@ -1,0 +1,110 @@
+* {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: rgb(243, 242, 251);
+    color: black;
+  }
+  
+  .page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+  }
+  
+  .header {
+    background: rgb(243, 242, 251);
+    padding: 40px 20px;
+    border-radius: 12px;
+    text-align: center;
+    width: 100%;
+  }
+  
+  .header h1 {
+    margin: 0 auto 18px auto;
+    font-size: 40px;
+    text-align: center;
+  }
+  
+  .filters {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .filters input,
+  .filters select {
+    height: 44px;
+    padding: 0 12px;
+    border-radius: 8px;
+    border: 1px solid rgb(183, 191, 213);
+    min-width: 220px;
+    background: white;
+    font-size: 14px;
+  }
+  
+  .filters button {
+    height: 44px;
+    padding: 0 18px;
+    border: none;
+    border-radius: 8px;
+    background: rgb(45, 95, 232);
+    color: white;
+    font-weight: bold;
+    cursor:pointer;
+  }
+  
+  .filters button:hover {
+    opacity: 0.9;
+  }
+  
+  .results {
+    margin-top: 26px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  
+  .card {
+    background: white;
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    text-transform: uppercase;
+  }
+  
+  .card h3 {
+    margin: 0 0 12px 0;
+    font-size: 22px;
+  }
+  
+  .card p {
+    margin: 6px 0;
+    font-weight: bold;
+    text-transform: none;
+  }
+  
+  .badge {
+    margin-top: 12px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: rgb(191, 217, 242);
+    font-weight: bold;
+    width: 100%;
+    text-align: left;
+    color: rgb(15, 95, 170);
+  }
+  
+  /*Desktop layout */
+    @media (min-width: 1024px) {
+        .results {
+            grid-template-columns: repeat(3, 1fr);
+          }
+    }
+
+
+    
